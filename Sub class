@@ -1,0 +1,71 @@
+
+package com.mycompany.part_a11;
+import java.util.Scanner;
+public class part_A {
+   int a,b,c;
+   void conditationalDemo()
+   {
+       Scanner oS=new Scanner(System.in);
+       System.out.println("enter the 3 positive integers");
+       this.a=oS.nextInt();
+       this.b=oS.nextInt();
+       this.c=oS.nextInt();
+       if(a>0 &b>0 &c>0)
+       {
+           if(a>b&a>c)
+           {
+               System.out.println(a+"greater");
+           }
+           else if(b>c)
+           {
+               System.out.println(b+"greater");
+           }
+           else{
+               System.out.println(c+"greater");
+           }
+       }
+       else
+       {
+           System.out.println("enter the correct values");
+       }
+       
+   }
+   void loopsDemo()
+   {
+        System.out.println("for loop demo");
+        for(int i=0;i<3;i++)
+        {
+            System.out.println(i);
+        }
+        System.out.println("while loop demo");
+        int i=0;
+        while(i<3)
+        {
+            System.out.println(i);
+            i++;
+        }
+        i=0;
+        do{
+            System.out.println(i);
+            i++;
+        }while(i<3);
+        int []a={1,2,3};
+        for(int j:a)
+        {
+            System.out.println(j);
+        }
+   }
+     
+}
+    
+    
+
+
+    
+
+
+      
+    
+
+    
+
