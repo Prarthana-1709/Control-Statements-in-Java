@@ -1,0 +1,34 @@
+
+package com.mycompany.part_a11;
+
+import java.util.Scanner;
+public class Part_A11  {
+
+    public static void main(String[] args) {
+        int choice;
+        while(true)
+        {
+            System.out.println("1.CD");
+            System.out.println("2.LP ");
+            System.out.println("3.exit");
+            Scanner oS=new Scanner(System.in);
+            System.out.println("enter the correct choice");
+            choice=oS.nextInt();
+            part_A objpart_A=new part_A();
+            switch(choice)
+            {
+                case 1:objpart_A.conditationalDemo();break;
+                case 2:objpart_A.loopsDemo();break;
+                case 3:System.exit(0);
+                default:System.out.println("enter the choice");
+            }
+        }
+       
+       
+       
+       
+      
+       
+    }
+}
+
